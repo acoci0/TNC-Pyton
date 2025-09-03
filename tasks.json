@@ -1,26 +1,37 @@
 {
     "tasks": [
         {
-            "task_id": 1,
-            "name": "GÖREV",
-            "description": "23",
-            "due_date": "Belirtilmemiş",
-            "department": "A",
-            "priority": "Belirtilmemiş",
-            "status": "tamamlandı",
-            "created_at": "2025-09-03 02:07:06",
-            "updated_at": "03-09-2025 04:32:15"
+            "task_id": 6,
+            "name": "GÖREV6",
+            "description": "Belirtilmemiş",
+            "due_date": "11-11-1111",
+            "department": "C",
+            "priority": "YÜKSEK",
+            "status": "tamamlanmadı",
+            "created_at": "2025-09-04 00:47:42",
+            "updated_at": "2025-09-04 00:47:42"
         },
         {
-            "task_id": 2,
-            "name": "GÖREV1",
-            "description": "Belirtilmemiş",
+            "task_id": 5,
+            "name": "GÖREV5",
+            "description": "G5",
             "due_date": "Belirtilmemiş",
             "department": "A",
-            "priority": "Belirtilmemiş",
-            "status": "tamamlandı",
-            "created_at": "2025-09-03 02:05:53",
-            "updated_at": "03-09-2025 04:07:26"
+            "priority": "ORTA",
+            "status": "tamamlanmadı",
+            "created_at": "2025-09-04 00:01:58",
+            "updated_at": "2025-09-04 00:01:58"
+        },
+        {
+            "task_id": 4,
+            "name": "GÖREV4",
+            "description": "G4",
+            "due_date": "Belirtilmemiş",
+            "department": "A",
+            "priority": "ORTA",
+            "status": "tamamlanmadı",
+            "created_at": "2025-09-03 03:16:47",
+            "updated_at": "04-09-2025 01:06:34"
         },
         {
             "task_id": 3,
@@ -34,16 +45,27 @@
             "updated_at": "03-09-2025 04:13:31"
         },
         {
-            "task_id": 4,
-            "name": "GÖREV4",
-            "description": "AÇIK",
+            "task_id": 2,
+            "name": "GÖREV1",
+            "description": "Belirtilmemiş",
             "due_date": "Belirtilmemiş",
-            "department": "B",
-            "priority": "ORTA",
-            "status": "tamamlanmadı",
-            "created_at": "2025-09-03 03:16:47",
-            "updated_at": "03-09-2025 04:14:44"
+            "department": "A",
+            "priority": "Belirtilmemiş",
+            "status": "tamamlandı",
+            "created_at": "2025-09-03 02:05:53",
+            "updated_at": "03-09-2025 04:07:26"
+        },
+        {
+            "task_id": 1,
+            "name": "GÖREV0",
+            "description": "G0",
+            "due_date": "04-09-2026",
+            "department": "C",
+            "priority": "YÜKSEK",
+            "status": "tamamlandı",
+            "created_at": "2025-09-03 02:07:06",
+            "updated_at": "04-09-2025 01:00:13"
         }
     ],
-    "next_id": 20
+    "next_id": 22
 }
